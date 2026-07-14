@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+**/__pycache__/
+**/*.py[cod]
+
+# Local generation workspace, source photos, rejected candidates, and QA runs.
+/gaogao-image-pet/
+
