@@ -11,8 +11,8 @@
 将 `gaogao` 目录复制到 Codex 的 pets 目录：
 
 ```bash
-mkdir -p "$HOME/.codex/pets"
-cp -R gaogao "$HOME/.codex/pets/gaogao"
+mkdir -p "$HOME/.codex/pets/gaogao"
+cp gaogao/pet.json gaogao/spritesheet.webp "$HOME/.codex/pets/gaogao/"
 ```
 
 包内结构：
@@ -46,4 +46,3 @@ gaogao/
 ## 说明
 
 仓库未附加开源许可证。除非权利人另行许可，请勿默认将素材视为可再授权内容。
-
